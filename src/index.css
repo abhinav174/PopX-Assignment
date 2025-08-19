@@ -1,0 +1,94 @@
+body {
+  background: #fafafc;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+.welcome-container, .form-container, .account-settings {
+  max-width: 320px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  background: #fafafc;
+  display: flex;
+  flex-direction: column;
+  min-height: 90vh;
+  justify-content: flex-end;
+}
+.primary-btn {
+  background: #7b30fa;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  height: 48px;
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+.secondary-btn {
+  background: #d6c9ed;
+  color: #7b30fa;
+  border: none;
+  border-radius: 8px;
+  height: 48px;
+  font-size: 1rem;
+}
+input, button {
+  width: 100%;
+  margin: 8px 0;
+  padding: 12px;
+  box-sizing: border-box;
+}
+@media (max-width: 480px) {
+  .welcome-container, .form-container, .account-settings {
+    padding: 12px;
+  }
+}
+/* Default light theme */
+body.light {
+  background: #fafafc;
+  color: #1f1f1f;
+}
+
+/* Dark theme */
+body.dark {
+  background: #1f1f1f;
+  color: #fafafc;
+}
+
+/* Button styling */
+.theme-switch-btn {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  background: transparent;
+  border: 2px solid currentColor;
+  border-radius: 24px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: 600;
+  z-index: 1000;
+}
+
+/* Adjust container backgrounds for each theme */
+body.light .welcome-container,
+body.light .form-container,
+body.light .account-settings {
+  background: #fafafc;
+}
+
+body.dark .welcome-container,
+body.dark .form-container,
+body.dark .account-settings {
+  background: #292929;
+  border-radius: 8px;
+}
+
+/* Input and button styling adjustments for dark mode */
+body.dark input,
+body.dark button {
+  background: #3b3b3b;
+  color: #fafafc;
+  border: none;
+}
+
+body.dark input::placeholder {
+  color: #c3c3c3;
+}
